@@ -7,7 +7,7 @@ describe('KT3 App API', () => {
     const response = await request(app).get('/');
 
     expect(response.statusCode).toBe(200);
-    expect(response.text).toBe('BROKEN');
+    expect(response.text).toBe('KT3 App');
   });
 
   test('GET /health should return status ok', async () => {
