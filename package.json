@@ -1,0 +1,35 @@
+{
+  "name": "devops-kt3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nadyalele/devops-kt3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nadyalele/devops-kt3/issues"
+  },
+  "homepage": "https://github.com/Nadyalele/devops-kt3#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "jest": "^30.5.2",
+    "pg": "^8.23.1",
+    "supertest": "^7.3.2"
+  }
+}
